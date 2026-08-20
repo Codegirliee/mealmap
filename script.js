@@ -1,0 +1,1 @@
+function save(){let days=[mon,tue,wed,thu,fri].map(x=>x.value).filter(Boolean);localStorage.mealmap=JSON.stringify(days);out.textContent=`🍓 Saved ${days.length} planned meals. Grocery list ready when you need it.`}
